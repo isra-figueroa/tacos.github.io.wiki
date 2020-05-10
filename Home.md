@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="yandex-verification" content="d30870d738e58186" />
+<meta name="yandex-verification" content="51d974a3ba49508f" />
 <meta charset="UTF-8">
     <link rel="STYLESHEET" type="text/css" href="estilo.css">
 </head>
